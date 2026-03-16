@@ -1,3 +1,6 @@
 import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+import { HomePage } from './home-page/home-page';
+export const routes: Routes = [
+   {path:'home-page', component: HomePage},
+   
+];
